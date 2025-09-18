@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.div1,.div2,.div3,.div4,.div5,.div6,.div7 {
+    border: 2px solid #000;
+}
+.cabecalho {
+    height: 137px;
+    background-color: rgb(36, 33, 66);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+ 
+.cabecalho a {
+    color: #f1f1f1;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+    font-size: 25px;
+    transition: color 0.3s;
+}
+
+.cabecalho a:hover {
+    color: #6ccff6;
+}
+
+.sessao1 {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: rgb(36, 33, 66);
+}
+
+ 
+.div1 {
+    height: 350px;
+    width: 33.33%;
+    flex: 1;
+    min-width: 250px;
+    height: auto;
+}
+ 
+.div1 img {
+    height: 100%;
+    width: 100%;
+}
+
+.titulo {
+    font-family: 'Cinzel', serif;
+    font-size: 35px;
+    color: #6ccff6;
+    text-align: center;
+}
+
+.div2 {
+    height: 350px;
+    background-color: rgb(22, 22, 41);
+    width: 33.33%;
+    text-align: center;
+    align-items: center;
+    font-family: 'Crimson Pro', serif;
+    flex: 1;
+    min-width: 250px;
+    height: auto;
+}
+
+.div2 p {
+    font-family: 'Cinzel', serif;
+}
+ 
+.div3 {
+    height: 350px;
+    width: 33.33%;
+    flex: 1;
+    min-width: 250px;
+    height: auto;
+}
+
+.div3 img {
+    height: 100%;
+    width: 100%;
+}
+ 
+.sessao2 {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: rgb(22, 22, 41);
+}
+ 
+.div4 {
+    height: 350px;
+    width: 25%;
+    flex: 1;
+    min-width: 200px;
+    height: auto;
+}
+
+.div4 img {
+    height: 100%;
+    width: 100%;
+}
+ 
+.div5 {
+    height: 350px;
+    width: 25%;
+    text-align: center;
+    align-items: center;
+    font-family: 'Crimson Pro', serif;
+    flex: 1;
+    min-width: 200px;
+    height: auto;
+}
+
+.div5 p {
+    font-family: 'Cinzel', serif;
+}
+ 
+.div6 {
+    height: 350px;
+    width: 25%;
+    flex: 1;
+    min-width: 200px;
+    height: auto;
+}
+
+.div6 img {
+    height: 100%;
+    width: 100%;
+}
+ 
+.div7 {
+    height: 350px;
+    background-color: rgb(22, 22, 41);
+    width: 25%;
+    text-align: center;
+    align-items: center;
+    font-family: 'Crimson Pro', serif;
+    flex: 1;
+    min-width: 200px;
+    height: auto;
+}
+
+.div7 p {
+    font-family: 'Cinzel', serif;
+}
+ 
+.rodape {
+    height: 150px;
+    background-color: rgb(36, 33, 66);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+ 
+.rodape a, p {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    font-family: 'Cinzel', serif;
+}
+ 
+
+
+@media (max-width: 768px) {
+    .sessao1, .sessao2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .div1, .div2, .div3,
+    .div4, .div5, .div6, .div7 {
+        width: 100%;
+        min-width: unset;
+    }
+
+    .cabecalho {
+        flex-direction: column;
+        height: auto;
+        gap: 0.5rem;
+    }
+
+    .cabecalho a {
+        font-size: 1.2rem;
+    }
+
+    .titulo {
+        font-size: 1.5rem;
+    }
+
+    .div2 p, .div5 p, .div7 p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 390px) {
+    body {
+        font-size: 14px;
+    }
+
+    .cabecalho a {
+        font-size: 1rem;
+    }
+
+    .titulo {
+        font-size: 1.2rem;
+    }
+
+    .div2 p, .div5 p, .div7 p {
+        font-size: 0.85rem;
+    }
+}
